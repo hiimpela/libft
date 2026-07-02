@@ -6,7 +6,7 @@
 /*   By: mwisniew <mwisniew@student.42warsaw.pl>    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/06/29 17:55:04 by mwisniew          #+#    #+#             */
-/*   Updated: 2026/06/29 17:55:05 by mwisniew         ###   ########.fr       */
+/*   Updated: 2026/07/02 19:02:51 by mwisniew         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,8 +16,8 @@ void	*ft_memcpy(void *dest, const void *src, size_t n)
 {
 	size_t	i;
 
-	if (!src || !dest)
-		return (NULL);
+	if (!src && !dest)
+		return (dest);
 	i = 0;
 	while (i < n)
 	{
